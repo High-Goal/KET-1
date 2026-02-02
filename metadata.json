@@ -1,0 +1,7 @@
+{
+  "name": "KET Space Quest: 30-Day Mastery",
+  "description": "A gamified 30-day English learning adventure designed for 10-year-old boys to pass the KET (A2 Key) exam, featuring an AI Space Buddy for interactive practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
